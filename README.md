@@ -2,6 +2,9 @@
 
 # 🎓 SUNGUR İHA Pilotluk Eğitim Akademisi
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 [![Akademi](https://img.shields.io/badge/Akademi-Aktif-success?style=for-the-badge&logo=academiccap)](https://github.com/arch-yunus/uav-mission-control)
 [![Müfredat](https://img.shields.io/badge/Müfredat-Kapsamlı-blue?style=for-the-badge&logo=book)](https://github.com/arch-yunus/uav-mission-control)
 
